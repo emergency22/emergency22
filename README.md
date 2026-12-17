@@ -3,6 +3,7 @@ CyberSecurity Specialist | Cloud, CyberSecurity, GRC, and Public Safety Backgrou
 <br>
 <a href="https://www.linkedin.com/in/alexdmurillo/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <br>
+
 I speak two languages fluently: Technology and Public Safety.
 
 With 17+ years as a Firefighter/Medical Provider and a decade in Emergency Management across FEMA, TEMA, and in local, state, and federal government, I bridge the gap between frontline emergency operations and reliable technical systems for public safety. I translate operational needs into scalable technology that performs when conditions are uncertain and stakes are high. In public safety, technology isn't about optics—it's about ensuring systems work when leaders rely on them for life-altering decisions. That conviction drives everything I do.
