@@ -1,6 +1,4 @@
 CyberSecurity Specialist | Cloud, CyberSecurity, GRC, and Public Safety Background | Public Trust | CompTIA Security+
-
-<br>
 <a href="https://www.linkedin.com/in/alexdmurillo/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <br>
 
