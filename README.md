@@ -1,4 +1,7 @@
 CyberSecurity Specialist | Cloud, CyberSecurity, GRC, and Public Safety Background | Public Trust | CompTIA Security+<br>
+
+<br>
+<a href="https://www.linkedin.com/in/alexdmurillo/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <br>
 I speak two languages fluently: Technology and Public Safety.
 
@@ -24,13 +27,9 @@ For 17+ years, I responded to thousands of fires, hazmat incidents, vehicle cras
 🎯What Sets Me Apart🎯
 I bring experience from both the technology layer (systems, cloud, cybersecurity) and the human layer (urgency, consequences, community impact). Whether administering a no-fail system, distributing 32 million pounds of food, or entering a burning building, I understand what's on the line—and what it takes to deliver.
 
-<br><br>
-<a href="https://www.linkedin.com/in/alexdmurillo/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<br>
 
 <div align="center" dir="auto">
  
-<br>
 <br>
 <a href="https://www.codewars.com/users/Alex_Murillo"><img alt="CodeWars" src="https://www.codewars.com/users/Alex_Murillo/badges/small"></a>&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://www.hackerrank.com/alex_d_murillo"><img alt="HackerRank" src="https://www.hackerrank.com/wp-content/uploads/2018/08/hackerrank_logo.png" height="20" style="max-width: 100%;"></a>&nbsp;&nbsp;&nbsp;&nbsp;
